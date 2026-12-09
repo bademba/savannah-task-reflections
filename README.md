@@ -34,4 +34,4 @@ Terraform modules I used in task 5 were AI Generated. I am not well conversant w
 
 
 #NB
-I spent 10 hours combined while working on the tasks. I had limited time because of a patient that needed my attention during the one week period.
+I spent 10 hours combined while working on the tasks. I had limited time because of a patient that needed my attention during the one week period. And with that I wasn't able to complete all the tasks on time.
