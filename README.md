@@ -33,5 +33,5 @@ While working on Task 1, I didnt rely on AI as I was conversant with Git and its
 Terraform modules I used in task 5 were AI Generated. I am not well conversant with terraform , however I found them easy to learn and use.
 
 
-#NB
+# NB
 I spent 10 hours combined while working on the tasks. I had limited time because of a patient that needed my attention during the one week period. And with that I wasn't able to complete all the tasks on time.
